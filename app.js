@@ -35,16 +35,67 @@ updateMatch();
 
 setInterval(updateMatch,15000);
 
+let elapsedSeconds = 52 * 60 + 48;
+
+setInterval(() => {
+  elapsedSeconds++;
+
+  const min = Math.floor(elapsedSeconds / 60);
+  const sec = elapsedSeconds % 60;
+
+  document.getElementById("clock").textContent =
+    `${min}:${sec.toString().padStart(2, "0")}`;
+}, 1000);
+
 const countryMap = {
+  ALG:"dz",
   ARG:"ar",
+  AUS:"au",
+  AUT:"at",
+  BEL:"be",
+  BIH:"ba",
   BRA:"br",
-  USA:"us",
   CAN:"ca",
-  MEX:"mx",
-  ESP:"es",
+  CPV:"cv",
+  CIV:"ci",
+  COL:"co",
+  COD:"cd",
+  CRC:"cr",
+  CUW:"cw",
+  CZE:"cz",
+  ECU:"ec",
+  EGY:"eg",
+  ENG:"gb",
   FRA:"fr",
   GER:"de",
-  ENG:"gb"
+  GHA:"gh",
+  HAI:"ht",
+  IRN:"ir",
+  IRQ:"iq",
+  JOR:"jo",
+  JPN:"jp",
+  KOR:"kr",
+  MAR:"ma",
+  MEX:"mx",
+  NED:"nl",
+  NZL:"nz",
+  NOR:"no",
+  PAN:"pa",
+  PAR:"py",
+  POR:"pt",
+  QAT:"qa",
+  KSA:"sa",
+  SCO:"gb-sct",
+  SEN:"sn",
+  RSA:"za",
+  ESP:"es",
+  SUI:"ch",
+  SWE:"se",
+  TUN:"tn",
+  TUR:"tr",
+  USA:"us",
+  URU:"uy",
+  UZB:"uz"
 };
 
 homeFlag.src =
