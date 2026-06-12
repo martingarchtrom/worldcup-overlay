@@ -1,4 +1,4 @@
-const API_KEY = "TU_API_KEY";
+const API_KEY = "0bcbb21acbe94dd6a18f8cee5dc7c9a5";
 
 async function updateMatch() {
 
@@ -6,7 +6,7 @@ async function updateMatch() {
     "https://api.football-data.org/v4/matches",
     {
       headers: {
-        "X-Auth-Token": "0bcbb21acbe94dd6a18f8cee5dc7c9a5"
+        "X-Auth-Token": API_KEY
       }
     }
   );
