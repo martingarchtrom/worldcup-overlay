@@ -6,7 +6,7 @@ async function updateMatch() {
     "https://api.football-data.org/v4/matches",
     {
       headers: {
-        "X-Auth-Token": 0bcbb21acbe94dd6a18f8cee5dc7c9a5
+        "X-Auth-Token": "0bcbb21acbe94dd6a18f8cee5dc7c9a5"
       }
     }
   );
@@ -98,8 +98,23 @@ const countryMap = {
   UZB:"uz"
 };
 
-homeFlag.src =
-  `https://flagcdn.com/w80/${countryMap[homeCode]}.png`;
+  function render(data){
 
-awayFlag.src =
-  `https://flagcdn.com/w80/${countryMap[awayCode]}.png`;
+  document.getElementById("homeCode").textContent =
+    data.homeCode;
+
+  document.getElementById("awayCode").textContent =
+    data.awayCode;
+
+  document.getElementById("homeScore").textContent =
+    data.homeScore;
+
+  document.getElementById("awayScore").textContent =
+    data.awayScore;
+
+  document.getElementById("homeFlag").src =
+    `https://flagcdn.com/w80/${countryMap[data.homeCode]}.png`;
+
+  document.getElementById("awayFlag").src =
+    `https://flagcdn.com/w80/${countryMap[data.awayCode]}.png`;
+}
